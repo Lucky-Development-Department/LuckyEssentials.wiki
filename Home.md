@@ -1,0 +1,3 @@
+Welcome to the LuckyEssentials wiki!
+
+This is just an explanation about this plugin's feature...
