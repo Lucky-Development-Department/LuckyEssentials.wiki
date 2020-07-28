@@ -319,15 +319,17 @@ Permission Node(s):
     luckyessentials.invsee.modify
   
 #### Kickall Command
-Used to kick all players
+Used to kick all players. Using ** means that it will also kick ops
 
 Usage:
 
     /kickall [reason]
+    /kickall ** [reason]
         
     Example:
       /kickall
       /kickall Maintainence!
+      /kickall ** Emergency Shutdown!
       
 Permission Node(s):
 
