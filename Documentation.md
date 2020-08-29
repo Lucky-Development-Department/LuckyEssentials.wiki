@@ -17,11 +17,13 @@
 - [Invsee](#Invsee-Command)  
 - [Kickall](#Kickall-Command)  
 - [More](#More-Command)  
+- [PluginManager](#PluginManager-Command)  
 - [Slots](#Slots-Command)  
 - [Smite](#Smite-Command)  
 - [Speed](#Speed-Command)  
 - [Sudo](#Sudo-Command)  
 - [Teleport](#Teleport-Command)  
+- [Teleport](#TeleportAll-Command)  
 - [Top](#Top-Command)
 - [Trolls](#Troll-Commands)
 
@@ -350,6 +352,36 @@ Permission Node(s):
 
     luckyessentials.more
   
+#### PluginManager Command
+Used to manage plugins
+
+Usage:
+
+    /less pm disable <plugin>
+    /less pm enable <plugin>
+    /less pm info <plugin>
+    /less pm list [-v]
+    /less pm load <plugin>
+    /less pm lookup <command>
+    /less pm reload <plugin>
+    /less pm restart <plugin>
+    /less pm unload <plugin>
+    /less pm usage <plugin>
+      
+Permission Node(s):
+
+    luckyessentials.pluginmanager
+    luckyessentials.pluginmanager.disable
+    luckyessentials.pluginmanager.enable
+    luckyessentials.pluginmanager.info
+    luckyessentials.pluginmanager.list
+    luckyessentials.pluginmanager.load
+    luckyessentials.pluginmanager.lookup
+    luckyessentials.pluginmanager.reload
+    luckyessentials.pluginmanager.restart
+    luckyessentials.pluginmanager.unload
+    luckyessentials.pluginmanager.usage
+
 #### Slots Command
 Used to modify the server slot.
 Players with the `luckyessentials.join_full` can join the server regardless of the server slot.
@@ -447,6 +479,26 @@ Permission Node(s):
     luckyessentials.teleport.potition.others
     luckyessentials.teleport.here
     
+#### TeleportAll Command
+Used to teleport all players...
+
+Usage:
+
+    /tpall [r=<range>/player] [otherPlayer]
+    /tpallpos [r=<range>] [world] <x> <y> <z> [yaw] [pitch]
+        
+    Example:
+      /tpall LyraMS
+      /tpall r=10 LyraMS
+      /tpallpos spawn 0 64 0
+      /tpallpos r=5 spawn 0 64 0
+      
+Permission Node(s):
+
+    luckyessentials.teleportall
+    luckyessentials.teleportall.others
+    luckyessentials.teleportall.potition
+
 #### Top Command
 Used to teleport to the top block in current position
 
