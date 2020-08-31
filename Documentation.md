@@ -1,6 +1,7 @@
 ## Commands
   
 - [LuckyEssentials](#LuckyEssentials-Command)
+- [ChatLock](#Chat-Lock-Command)  
 - [Clear](#Clear-Inventory-Command)  
 - [EditSign](#Edit-Sign-Command)  
 - [Enchant](#Enchant-Command)  
@@ -17,6 +18,7 @@
 - [Invsee](#Invsee-Command)  
 - [Kickall](#Kickall-Command)  
 - [More](#More-Command)  
+- [PlayerInfo](#Playerinfo-Command)  
 - [PluginManager](#PluginManager-Command)  
 - [Slots](#Slots-Command)  
 - [Smite](#Smite-Command)  
@@ -53,6 +55,29 @@ Usage:
 Permission Node(s):
 
     luckyessentials.reload
+
+#### Chat Lock Command
+Used to toggle chatlock. Use `luckyessentials.chatlock.bypass` to bypass chatlock
+
+Usage:
+
+    /chatlock
+    /chatlock -s
+    /chatlock -a
+    
+    Types: 
+     -s means silent, meaning players won't get any notification about chatlock
+     -a means anonymous, meaning players won't get any notification about who toggled chatlock
+    
+    Example:
+      /chatlock
+      /chatlock -s
+      /chatlock -a
+
+Permission Node(s):
+
+    luckyessentials.chatlock
+    luckyessentials.chatlock.bypass
 
 #### Clear Inventory Command
 Used to clear inventory of self or others
@@ -352,6 +377,18 @@ Permission Node(s):
 
     luckyessentials.more
   
+#### PlayerInfo Command
+Used to get useful info about another player (especially for debugging)
+
+Usage:
+
+    /playerinfo
+    /playerinfo <offlinePlayer>
+      
+Permission Node(s):
+
+    luckyessentials.playerinfo
+
 #### PluginManager Command
 Used to manage plugins
 
