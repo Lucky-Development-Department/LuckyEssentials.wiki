@@ -574,7 +574,9 @@ Permission Node(s):
     
 Available Trolls:
 
+    FakeBreak -> Broken blocks will shortly reappear
     FakePlace -> Placed blocks will shortly disappear
+    LagBack -> Random fake lagbacks
     NoBreak -> Can't break blocks
     NoDamage -> Can't damage other entities
     NoHit -> Can't hit other entities
@@ -582,3 +584,4 @@ Available Trolls:
     NoPickup -> Can't pickup items
     NoPlace -> Can't place blocks
     OneTap -> Death in 1 hit
+    Sticky -> Cannot be 1.5 blocks higher than the highest block in location
