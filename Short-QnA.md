@@ -1,0 +1,5 @@
+- **Supported Minecraft version?** 1.8.x-1.12.x
+- **Tested Minecraft version?** 1.8.9-1.12.2
+- **Support for 1.13+ when?** no lol. But probs if my server releases a 1.13+ minigame, I'll update it to 1.13+.
+- **Why kotlin?** idk, I was just practicing my kotlin skills here. One day, I might recode it in java tho.
+- **Why can't I customize the messages?** Too lazy to add messages.yml :P
